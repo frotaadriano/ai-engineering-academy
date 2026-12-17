@@ -1,6 +1,6 @@
 import { useLayoutEffect, useRef } from 'react'
 import { Link, matchPath, Outlet, useLocation } from 'react-router'
-import { academyName, destinations } from '../content/academy'
+import { academyName, destinations, projectIntelligencePath } from '../content/academy'
 import { useTheme } from '../theme'
 import { Footer } from './Footer'
 import { Header } from './Header'
@@ -17,9 +17,9 @@ export function Layout() {
       ? academyName
       : `${destination?.title ?? 'Página não encontrada'} | ${academyName}`
 
-    const target = hash === '#modulos' || hash === '#conteudo'
-      ? document.getElementById(hash.slice(1))
-      : null
+    const isSectionLink = hash === '#modulos' || hash === '#conteudo'
+      || (destination?.path === projectIntelligencePath && hash.startsWith('#pi-'))
+    const target = isSectionLink ? document.getElementById(hash.slice(1)) : null
     if (target) {
       target.focus({ preventScroll: true })
       target.scrollIntoView()

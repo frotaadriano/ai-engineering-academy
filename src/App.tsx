@@ -1,8 +1,9 @@
 import { Route, Routes } from 'react-router'
 import { Layout } from './components/Layout'
-import { destinations } from './content/academy'
+import { destinations, projectIntelligencePath } from './content/academy'
 import { Home } from './pages/Home'
 import { NoticePage } from './pages/NoticePage'
+import { ProjectIntelligence } from './pages/ProjectIntelligence'
 
 export function App() {
   return (
@@ -13,7 +14,9 @@ export function App() {
           <Route
             key={path}
             path={path}
-            element={<NoticePage label="Em preparação" title={title} description={summary} />}
+            element={path === projectIntelligencePath
+              ? <ProjectIntelligence />
+              : <NoticePage label="Em preparação" title={title} description={summary} />}
           />
         ))}
         <Route

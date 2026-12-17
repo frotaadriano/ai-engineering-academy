@@ -1,0 +1,30 @@
+{
+  "generatedAt": "2026-12-17T18:09:36+00:00",
+  "commits": [
+    {
+      "hash": "f994a1e",
+      "message": "feat: implement academy visual foundation and theme switching",
+      "date": "2026-12-17",
+      "type": "feat",
+      "tags": [
+        "v0.2"
+      ]
+    },
+    {
+      "hash": "f0eba4e",
+      "message": "docs: initialize academy project foundation",
+      "date": "2026-12-17",
+      "type": "docs",
+      "tags": [
+        "v0.1"
+      ]
+    },
+    {
+      "hash": "1e6a8f4",
+      "message": "Initial commit",
+      "date": "2026-12-15",
+      "type": null,
+      "tags": []
+    }
+  ]
+}

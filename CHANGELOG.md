@@ -1,6 +1,13 @@
 # Changelog
 
-## Não lançado — v0.2 Visual Foundation
+## Não lançado — v0.3 Project Intelligence Hub
+
+### Adicionado
+
+- Página Project Intelligence com visão geral, diagramas, árvore navegável e histórico Git filtrável.
+- Changelog e roadmap visuais a partir dos Markdown, com geração local do instantâneo Git público.
+
+## v0.2 — Visual Foundation
 
 ### Adicionado
 

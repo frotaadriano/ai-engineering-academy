@@ -1,10 +1,15 @@
 # Especificação do produto
 
-## Áreas futuras do portal
+## Áreas implementadas
 
 - Home
-- Workshops
 - Project Intelligence
+
+Project Intelligence apresenta a visão geral, a arquitetura, a estrutura e o fluxo atuais, o histórico Git filtrável e a evolução documentada do projeto. Consulte o [guia de atualização dos dados](../README.md#atualizar-project-intelligence).
+
+## Áreas futuras do portal
+
+- Workshops
 - Agent Playground
 - AI Observability
 - Knowledge Hub
@@ -14,5 +19,4 @@ Detalhamento das áreas e mecanismo de acesso ao Instructor Mode: `TBD`.
 
 ## Outros requisitos futuros
 
-- Apresentar um histórico visual de commits.
 - Converter documentos com Microsoft MarkItDown.

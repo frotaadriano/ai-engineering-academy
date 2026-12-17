@@ -1,6 +1,7 @@
 type Accent = 'primary' | 'secondary'
 
 export const academyName = 'AI Engineering Academy'
+export const projectIntelligencePath = '/project-intelligence'
 
 export type Destination = {
   path: `/${string}`
@@ -51,7 +52,7 @@ export const workshops = [
 
 export const resources = [
   {
-    path: '/project-intelligence',
+    path: projectIntelligencePath,
     title: 'Project Intelligence',
     summary: 'Entenda a estrutura e as decisões do projeto.',
     icon: 'code',

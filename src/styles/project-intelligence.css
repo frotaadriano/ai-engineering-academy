@@ -1,0 +1,223 @@
+.intelligence__index,
+.intelligence__controls,
+.intelligence__metadata {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: var(--space-sm);
+}
+
+.intelligence__section,
+.intelligence__architecture,
+.intelligence__architecture-group {
+  display: grid;
+  gap: var(--space-md);
+}
+
+.intelligence__section {
+  padding-top: var(--space-lg);
+  border-top: 1px solid var(--color-divider);
+  scroll-margin-top: var(--space-md);
+}
+
+.intelligence__section h2 {
+  font: var(--type-display);
+  font-size: clamp(1.5rem, 3vw, 2rem);
+}
+
+.intelligence__section h3 {
+  font: var(--type-title);
+}
+
+.intelligence__section h3.meta {
+  font: var(--type-label);
+  text-transform: uppercase;
+}
+
+.intelligence__section a {
+  color: var(--color-primary);
+  text-decoration: underline;
+  text-underline-offset: 0.16em;
+}
+
+.intelligence__grid,
+.intelligence__flow,
+.intelligence__diagram {
+  display: grid;
+  gap: var(--space-md);
+}
+
+.intelligence__panel {
+  display: grid;
+  align-content: start;
+  gap: var(--space-sm);
+  padding: var(--space-md);
+  border-radius: var(--radius-card);
+  overflow-wrap: anywhere;
+}
+
+.intelligence__panel ul:not(.intelligence__tree) {
+  margin: 0;
+  padding-inline-start: var(--space-lg);
+}
+
+.intelligence__panel li + li {
+  margin-top: var(--space-xs);
+}
+
+.intelligence__document-group {
+  display: grid;
+  gap: var(--space-xs);
+}
+
+.intelligence__document-group h4 {
+  margin: 0;
+  text-transform: uppercase;
+}
+
+.intelligence__flow,
+.intelligence__diagram,
+.intelligence__timeline,
+.intelligence__tree {
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+.intelligence__diagram {
+  gap: var(--space-lg);
+}
+
+.intelligence__diagram li {
+  position: relative;
+  min-width: 0;
+}
+
+.intelligence__diagram:not(.intelligence__diagram--planned) li + li::before {
+  position: absolute;
+  top: calc(var(--space-lg) / -2);
+  left: 50%;
+  width: 0.45rem;
+  height: 0.45rem;
+  border-right: 2px solid var(--color-primary);
+  border-bottom: 2px solid var(--color-primary);
+  content: "";
+  transform: translate(-50%, -50%) rotate(45deg);
+}
+
+.intelligence__architecture-group {
+  align-items: start;
+}
+
+.intelligence__diagram .card {
+  border-radius: var(--radius);
+}
+
+.intelligence__diagram--planned .card {
+  border-style: dashed;
+  border-color: var(--color-outline);
+}
+
+.intelligence__disclosure > summary {
+  padding: var(--space-sm) var(--space-md);
+  border-radius: var(--radius);
+  color: var(--card-accent, var(--color-primary));
+  font: var(--type-control);
+  cursor: pointer;
+}
+
+.intelligence__disclosure > summary:hover {
+  background: var(--color-surface-high);
+}
+
+.intelligence__disclosure > p {
+  padding: 0 var(--space-md) var(--space-sm);
+}
+
+.intelligence__tree .intelligence__tree {
+  margin-inline-start: var(--space-md);
+  padding-inline-start: var(--space-sm);
+  border-inline-start: 1px solid var(--color-outline);
+}
+
+.intelligence__tree-file {
+  padding: var(--space-xs) var(--space-md);
+}
+
+.intelligence__controls select {
+  min-width: 0;
+  max-width: 100%;
+  padding: var(--space-sm);
+  border: 1px solid var(--color-outline);
+  border-radius: var(--radius);
+  background: var(--color-surface-low);
+  color: var(--color-text);
+  font: var(--type-control);
+}
+
+.intelligence__timeline {
+  display: grid;
+  gap: var(--space-md);
+  margin-inline-start: var(--space-xs);
+  padding-inline-start: var(--space-lg);
+  border-inline-start: 1px solid var(--color-outline);
+}
+
+.intelligence__timeline > li {
+  position: relative;
+}
+
+.intelligence__timeline > li::before {
+  position: absolute;
+  top: var(--space-lg);
+  left: calc(-0.3125rem - var(--space-lg));
+  width: 0.5625rem;
+  height: 0.5625rem;
+  border: 1px solid var(--color-outline);
+  border-radius: var(--radius-full);
+  background: var(--color-surface);
+  content: "";
+}
+
+.intelligence__timeline > li[data-checkpoint="true"]::before {
+  border-color: var(--color-primary);
+  background: var(--color-primary);
+}
+
+.intelligence__timeline > li[data-checkpoint="true"] .card {
+  border-inline-start: 3px solid var(--color-primary);
+}
+
+.intelligence__badge {
+  padding: var(--space-xs) var(--space-sm);
+  border-radius: var(--radius-full);
+  background: var(--color-surface-high);
+}
+
+.intelligence__badge--checkpoint {
+  background: var(--color-primary);
+  color: var(--color-on-primary);
+}
+
+@media (min-width: 48rem) {
+  .intelligence__grid,
+  .intelligence__flow {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+
+  .intelligence__diagram {
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+  }
+
+  .intelligence__diagram:not(.intelligence__diagram--planned) li + li::before {
+    top: var(--space-md);
+    left: calc(var(--space-lg) / -2);
+    transform: translate(-50%, -50%) rotate(-45deg);
+  }
+}
+
+@media (min-width: 64rem) {
+  .intelligence__flow {
+    grid-template-columns: repeat(4, minmax(0, 1fr));
+  }
+}
